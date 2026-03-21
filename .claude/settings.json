@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install firebase firebase-admin)",
+      "Bash(node -e \"require\\(''firebase''\\); require\\(''firebase-admin''\\); console.log\\(''OK''\\)\")",
+      "Bash(head -5 \"c:\\\\Users\\\\yashk\\\\Downloads\\\\TutorAI\\\\src\\\\app\\\\\\(auth\\)\\\\login\\\\page.tsx\")",
+      "Bash(head -5 \"c:\\\\Users\\\\yashk\\\\Downloads\\\\TutorAI\\\\src\\\\app\\\\\\(auth\\)\\\\register\\\\page.tsx\")"
+    ]
+  },
+  "enabledPlugins": {
+    "security-guidance@claude-plugins-official": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -rl \"from ''@/components/ui/toaster''\" src/components/tasks src/components/coins \"src/app/\\(main\\)/tasks\")",
+      "Bash(sed -i \"s|import { useToast } from ''@/hooks/useToast''|import { toast } from ''@/hooks/useToast''|g\" src/components/tasks/ApplicationForm.tsx src/components/tasks/ApplicationList.tsx src/components/tasks/PostTaskForm.tsx src/components/coins/PurchaseCoins.tsx \"src/app/\\(main\\)/tasks/[id]/page.tsx\")",
+      "Bash(sed -i \"s|const { toast } = useToast\\(\\)||g\" src/components/tasks/ApplicationForm.tsx src/components/tasks/ApplicationList.tsx src/components/tasks/PostTaskForm.tsx src/components/coins/PurchaseCoins.tsx \"src/app/\\(main\\)/tasks/[id]/page.tsx\")"
+    ]
+  }
+}
